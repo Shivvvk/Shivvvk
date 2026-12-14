@@ -22,7 +22,6 @@ Full Stack Developer | Cloud & DevOps Enthusiast | Problem Solver
 - 🎓 B.Tech Computer Science and Engineering student at Lovely Professional University.
 - 💻 Passionate about Full Stack Development and Backend Engineering.
 - ☁️ Hands-on experience with cloud computing and deployment automation.
-- 🧩 Solved 400+ Data Structures and Algorithms problems.
 - 🏆 Secured 1st position in the Code Flux Hackathon.
 - 🤖 Exploring AI agents, Generative AI and intelligent automation.
 - 🌱 Currently strengthening backend development, system design and DevOps skills.
