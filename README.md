@@ -103,8 +103,6 @@ AWS EC2 · ECS · ECR · S3 · IAM · VPC · CI/CD
 ---
 
 ## 🧠 Problem Solving
-
-- 400+ DSA problems solved.
 - Java-based algorithm implementation.
 - Arrays, Strings, Linked Lists, Trees and other core data structures.
 - Algorithm optimization and complexity analysis.
